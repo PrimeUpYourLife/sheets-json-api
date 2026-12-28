@@ -20,6 +20,6 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "posthog-node": "^6.6.0"
+    "posthog-node": "^6.13.1"
   }
 }
